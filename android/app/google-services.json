@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "787378719891",
+    "project_id": "zauthentik",
+    "storage_bucket": "zauthentik.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787378719891:android:cc91677b594f64fa7fd166",
+        "android_client_info": {
+          "package_name": "com.example.zauthentik"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7x0qZVJlVzH4xueZn5QJ2FI4xV371_ZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
